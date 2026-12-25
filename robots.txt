@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dmitriyfod.github.io/kill-switch-gid/sitemap.xml

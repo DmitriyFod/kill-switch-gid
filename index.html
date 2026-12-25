@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kill Switch в VPN: что это, зачем нужен, как включить</title>
+<meta name="description" content="Что делает Kill Switch при обрыве VPN, чем системная блокировка отличается от функции приложения, кому она нужна и кому только помешает.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://dmitriyfod.github.io/kill-switch-gid/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Kill Switch в VPN: что это, зачем нужен, как включить">
+<meta property="og:description" content="Что делает Kill Switch при обрыве VPN, чем системная блокировка отличается от функции приложения, кому она нужна и кому только помешает.">
+<meta property="og:url" content="https://dmitriyfod.github.io/kill-switch-gid/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Roboto:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Kill Switch: зачем VPN нужен аварийный выключатель", "description": "Что делает Kill Switch при обрыве VPN, чем системная блокировка отличается от функции приложения, кому она нужна и кому только помешает.", "inLanguage": "ru", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "mainEntityOfPage": "https://dmitriyfod.github.io/kill-switch-gid/", "author": {"@type": "Organization", "name": "Mamba VPN"}, "publisher": {"@type": "Organization", "name": "Mamba VPN"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Замедляет ли Kill Switch интернет?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Это правило «пускать или не пускать», а не дополнительная обработка."}}, {"@type": "Question", "name": "Включён ли он по умолчанию?", "acceptedAnswer": {"@type": "Answer", "text": "По-разному. В одних программах да, в других его нужно искать в настройках. Проверьте сами, это две минуты."}}]}]}</script>
+</head>
+<body class="split home">
+<a class="skip" href="#m">К содержанию</a>
+<header class="site"><a class="brand" href="./">Kill Switch</a><p class="tag">Что происходит, когда VPN обрывается, и как не выпустить трафик наружу</p><nav class="menu" aria-label="Разделы"><a href="./" aria-current=page>Главная</a><a href="./android">Android</a><a href="./iphone">iPhone</a><a href="./kompyuter">Windows и macOS</a><a href="./proverka">Проверка</a></nav></header>
+<main id="m"><div class="hero"><div class="ht"><h1>Kill Switch: зачем VPN нужен аварийный выключатель</h1><p class="meta">Обновлено 25 декабря 2026</p></div><svg class="art" viewBox="0 0 260 180" aria-hidden="true" font-family="inherit"><path d="M10 90h75M175 90h75" stroke="#b3211a" stroke-width="12"/><circle cx="90" cy="90" r="13" fill="#1b1f24"/><circle cx="170" cy="90" r="13" fill="#1b1f24"/><path d="m90 90 66-52" stroke="#1b1f24" stroke-width="12" stroke-linecap="round"/></svg></div><div class="grid"><article><div class="answer"><b>Коротко</b><p>Kill Switch перекрывает интернет, если VPN отключился сам. Без него устройство молча продолжает работать напрямую, и вы этого не заметите. Цена защиты: пока туннель не поднялся, сети нет совсем.</p></div>
+<h2 id="r1">Что происходит при обрыве</h2>
+<div class="tw" tabindex="0"><table><thead><tr><th scope="col">Момент</th><th scope="col">Без Kill Switch</th><th scope="col">С Kill Switch</th></tr></thead><tbody><tr><td>VPN работает</td><td>трафик в туннеле</td><td>трафик в туннеле</td></tr><tr><td>Обрыв</td><td>трафик идёт напрямую</td><td>трафик остановлен</td></tr><tr><td>VPN восстановился</td><td>снова в туннеле</td><td>снова в туннеле</td></tr><tr><td>Заметите ли вы</td><td>скорее нет</td><td>сразу: страницы не грузятся</td></tr></tbody></table></div>
+<h2 id="r2">Два вида</h2>
+<ul><li><strong>Системный.</strong> Правило задаёт сама система: Android с пунктом «Блокировать соединения без VPN» или файрвол компьютера. Действует, даже если приложение упало.</li><li><strong>В приложении.</strong> Работает, пока живо само приложение или его служба. Надёжность зависит от разработчика.</li></ul>
+<h2 id="r3">Кому включать</h2>
+<ul><li>Тем, кто работает с документами в чужих сетях.</li><li>Тем, кому нельзя показывать настоящий адрес рабочему сервису даже на секунду.</li></ul>
+<h2 id="r4">Кому не стоит</h2>
+<ul><li>Если VPN нужен время от времени.</li><li>Если банк и Госуслуги пущены мимо VPN: блокировка оставит их без сети.</li><li>Если соединение часто рвётся. Сначала устраните причину, для этого есть <a href="https://vpn-zhurnal.com/vpn-razryvaetsya/">разбор обрывов</a>.</li></ul>
+<h2 id="r5">Частые вопросы</h2><div class="faq"><details><summary>Замедляет ли Kill Switch интернет?</summary><p>Нет. Это правило «пускать или не пускать», а не дополнительная обработка.</p></details><details><summary>Включён ли он по умолчанию?</summary><p>По-разному. В одних программах да, в других его нужно искать в настройках. <a href="./proverka">Проверьте сами</a>, это две минуты.</p></details></div></article><nav class="toc" aria-label="Содержание"><b>На странице</b><a href="#r1">Что происходит при обрыве</a><a href="#r2">Два вида</a><a href="#r3">Кому включать</a><a href="#r4">Кому не стоит</a><a href="#r5">Частые вопросы</a></nav></div><section class="more"><h2>Все материалы</h2><div class="cards"><a href="./android"><b>Android</b><span>Где на Android включить «Постоянную VPN» и «Блокировать соединения без VPN», что делать, если пунктов нет, и какие есть побочные эффекты.</span></a><a href="./iphone"><b>iPhone</b><span>Почему на личном iPhone нет системного Kill Switch, как работает подключение по запросу и какие настройки уменьшают риск утечки.</span></a><a href="./kompyuter"><b>Windows и macOS</b><span>Как включить блокировку трафика без VPN в клиенте, что делать, если функции нет, и как вернуть интернет, если программа удалена, а блокировка осталась.</span></a><a href="./proverka"><b>Проверка</b><span>Простой тест обрыва VPN на телефоне и компьютере: что запустить, как смоделировать сбой и как понять, что трафик не ушёл напрямую.</span></a></div></section></main>
+<footer class="site-foot"><p>Сайт ведёт команда проекта Mamba VPN. «VPN Журнал», куда ведут некоторые ссылки, тоже наш проект.</p><p>Материалы справочные. Названия пунктов меню зависят от версии системы и устройства.</p></footer>
+</body>
+</html>

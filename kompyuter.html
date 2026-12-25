@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kill Switch на Windows и macOS: как настроить</title>
+<meta name="description" content="Как включить блокировку трафика без VPN в клиенте, что делать, если функции нет, и как вернуть интернет, если программа удалена, а блокировка осталась.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://dmitriyfod.github.io/kill-switch-gid/kompyuter">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Kill Switch на Windows и macOS: как настроить">
+<meta property="og:description" content="Как включить блокировку трафика без VPN в клиенте, что делать, если функции нет, и как вернуть интернет, если программа удалена, а блокировка осталась.">
+<meta property="og:url" content="https://dmitriyfod.github.io/kill-switch-gid/kompyuter">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Roboto:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Kill Switch на компьютере: приложение, файрвол или роутер", "description": "Как включить блокировку трафика без VPN в клиенте, что делать, если функции нет, и как вернуть интернет, если программа удалена, а блокировка осталась.", "inLanguage": "ru", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "mainEntityOfPage": "https://dmitriyfod.github.io/kill-switch-gid/kompyuter", "author": {"@type": "Organization", "name": "Mamba VPN"}, "publisher": {"@type": "Organization", "name": "Mamba VPN"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Пропадает ли доступ к принтеру?", "acceptedAnswer": {"@type": "Answer", "text": "При строгом режиме может. Ищите пункт «Разрешить локальную сеть»."}}, {"@type": "Question", "name": "Работает ли блокировка после сна?", "acceptedAnswer": {"@type": "Answer", "text": "Не у всех программ. Это как раз стоит проверить руками."}}]}]}</script>
+</head>
+<body class="split">
+<a class="skip" href="#m">К содержанию</a>
+<header class="site"><a class="brand" href="./">Kill Switch</a><p class="tag">Что происходит, когда VPN обрывается, и как не выпустить трафик наружу</p><nav class="menu" aria-label="Разделы"><a href="./">Главная</a><a href="./android">Android</a><a href="./iphone">iPhone</a><a href="./kompyuter" aria-current=page>Windows и macOS</a><a href="./proverka">Проверка</a></nav></header>
+<main id="m"><div class="hero"><div class="ht"><h1>Kill Switch на компьютере: приложение, файрвол или роутер</h1><p class="meta">Обновлено 25 декабря 2026</p></div><svg class="art" viewBox="0 0 260 180" aria-hidden="true" font-family="inherit"><path d="M10 90h75M175 90h75" stroke="#b3211a" stroke-width="12"/><circle cx="90" cy="90" r="13" fill="#1b1f24"/><circle cx="170" cy="90" r="13" fill="#1b1f24"/><path d="m90 90 66-52" stroke="#1b1f24" stroke-width="12" stroke-linecap="round"/></svg></div><div class="grid"><article><div class="answer"><b>Коротко</b><p>Используйте функцию самого клиента: она правильно пропускает подключение к серверу и блокирует остальное. Ручные правила файрвола оставьте тем, кто умеет их отменять.</p></div>
+<h2 id="r1">Где искать в клиенте</h2>
+<p>Слова в настройках: Kill Switch, «Аварийное отключение», «Блокировать трафик без VPN», Network Lock. Часто есть два режима.</p>
+<div class="tw" tabindex="0"><table><thead><tr><th scope="col">Режим</th><th scope="col">Когда блокирует</th></tr></thead><tbody><tr><td>Обычный</td><td>только при внезапном обрыве</td></tr><tr><td>Строгий</td><td>всегда, пока VPN не подключён, даже если вы выключили его сами</td></tr></tbody></table></div>
+<p>Начинайте с обычного.</p>
+<h2 id="r2">WireGuard для Windows</h2>
+<p>Если в туннель направлен весь трафик, в редакторе туннеля есть флажок «Блокировать трафик вне туннеля». Он выполняет ту же роль.</p>
+<h2 id="r3">Интернета нет после удаления программы</h2>
+<p>Такое бывает: правила блокировки остались, а убрать их некому.</p>
+<ol><li>Установите программу снова, выключите Kill Switch, затем удалите обычным способом.</li><li>Не помогло, в Windows откройте «Параметры», «Сеть и Интернет», «Сброс сети».</li><li>Проверьте, что в свойствах адаптера не остался чужой DNS.</li><li>На macOS удалите лишнюю конфигурацию в разделе «VPN и фильтры».</li></ol>
+<aside class="note"><p>Сброс сети удалит сохранённые сети Wi-Fi и другие VPN. Выпишите пароли заранее.</p></aside>
+<h2 id="r4">Блокировка на роутере</h2>
+<p>Если VPN настроен на роутере, запретите выход в интернет через обычное подключение для нужных устройств. Тогда компьютер вообще не знает прямого пути. Это надёжнее всего, но требует роутера с гибкими правилами.</p>
+<h2 id="r5">Частые вопросы</h2><div class="faq"><details><summary>Пропадает ли доступ к принтеру?</summary><p>При строгом режиме может. Ищите пункт «Разрешить локальную сеть».</p></details><details><summary>Работает ли блокировка после сна?</summary><p>Не у всех программ. Это как раз стоит <a href="./proverka">проверить руками</a>.</p></details></div></article><nav class="toc" aria-label="Содержание"><b>На странице</b><a href="#r1">Где искать в клиенте</a><a href="#r2">WireGuard для Windows</a><a href="#r3">Интернета нет после удаления программы</a><a href="#r4">Блокировка на роутере</a><a href="#r5">Частые вопросы</a></nav></div><section class="more"><h2>Читайте дальше</h2><div class="cards"><a href="./android"><b>Android</b><span>Где на Android включить «Постоянную VPN» и «Блокировать соединения без VPN», что делать, если пунктов нет, и какие есть побочные эффекты.</span></a><a href="./iphone"><b>iPhone</b><span>Почему на личном iPhone нет системного Kill Switch, как работает подключение по запросу и какие настройки уменьшают риск утечки.</span></a><a href="./proverka"><b>Проверка</b><span>Простой тест обрыва VPN на телефоне и компьютере: что запустить, как смоделировать сбой и как понять, что трафик не ушёл напрямую.</span></a></div></section></main>
+<footer class="site-foot"><p>Сайт ведёт команда проекта Mamba VPN. «VPN Журнал», куда ведут некоторые ссылки, тоже наш проект.</p><p>Материалы справочные. Названия пунктов меню зависят от версии системы и устройства.</p></footer>
+</body>
+</html>

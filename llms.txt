@@ -1,0 +1,9 @@
+# Kill Switch
+
+> Что происходит, когда VPN обрывается, и как не выпустить трафик наружу. Сайт проекта Mamba VPN.
+
+- [Kill Switch в VPN: что это, зачем нужен, как включить](https://dmitriyfod.github.io/kill-switch-gid/): Что делает Kill Switch при обрыве VPN, чем системная блокировка отличается от функции приложения, кому она нужна и кому только помешает.
+- [Kill Switch на Android: как включить блокировку без VPN](https://dmitriyfod.github.io/kill-switch-gid/android): Где на Android включить «Постоянную VPN» и «Блокировать соединения без VPN», что делать, если пунктов нет, и какие есть побочные эффекты.
+- [Kill Switch на iPhone: есть ли он и чем заменить](https://dmitriyfod.github.io/kill-switch-gid/iphone): Почему на личном iPhone нет системного Kill Switch, как работает подключение по запросу и какие настройки уменьшают риск утечки.
+- [Kill Switch на Windows и macOS: как настроить](https://dmitriyfod.github.io/kill-switch-gid/kompyuter): Как включить блокировку трафика без VPN в клиенте, что делать, если функции нет, и как вернуть интернет, если программа удалена, а блокировка осталась.
+- [Как проверить Kill Switch: тест обрыва VPN за 2 минуты](https://dmitriyfod.github.io/kill-switch-gid/proverka): Простой тест обрыва VPN на телефоне и компьютере: что запустить, как смоделировать сбой и как понять, что трафик не ушёл напрямую.
